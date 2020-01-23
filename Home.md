@@ -2,7 +2,8 @@ Welcome to the Repo-17 wiki!
 
 # 1.Problem Definition
 
-Need statement: Due to lack of labour and to increase yield,few agriculturists in a village want to go for mechanization of various process involved in farming.Now they are in need of automated solutions for processess like seed sowing,plantation and harvesting.
+**Need statement:** Due to lack of labour and to increase yield,few agriculturists in a village want to go for mechanization of various process involved in farming.Now they are in need of automated solutions for processess like seed sowing,plantation and harvesting.
+
 
 
 ## Question and answer
@@ -16,13 +17,70 @@ Need statement: Due to lack of labour and to increase yield,few agriculturists i
 |6.|Within what time you want it to be done?|Within 4 months|Constraint|
 |7.|Number of seeds that a machine should sow at a time?|4-5|Constraint|
 |8.|For which shape of seeds the machine should work?|The machine should work for all shape of seeds|Objective|
-|9.|What should be the size of the machine?|       |Constraint|
+|9.|What should be the size of the machine?| try to make within H-20cm L-30cm W-30cm|Constraint|
 |10.|Quantity of seeds that a machine can hold at a time?|Less than 100g|Constraint|
 |11.|Does the machine require fuel to run?|No fuel is used|Objective|
 |12.|Do you need any indication if the seed container is empty?|Yes the should be an indication of light or sound|Function|
 |13.|Should the machine automatic or manual?|The machine should be automatic|Objective|  
 |14.|How should we control the machine?|Using an app|Objective|
-|15.|What other features are expected?|Replaceable battery|Objective|  
+|15.|What other features are expected?|Replaceable battery|Objective| 
+|16.|what all the things it has to hold|It should hold seeds|Function|
 
-# problem definition
-Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 3kgs and the cost should not exceed Rs4000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are            .Machine should indicate if the seed tray gets empty or overloaded.
+
+
+             
+## 1.2 Basic survey and requirements  
+|  **Observation from surveys**  |  **Requirements**  |
+|----------------------------|----------------|
+|1.Weight of machine|It should be easily transportable.thus it should weigh less|
+|2.Motors|Different kind of motors which can run device smoothly|
+|3.Use of machine|Sowing seeds in trays|
+|4.Cost|Machine should be build within minimum budget|
+|5.Supply of power|Through batteries|
+
+
+
+            
+## 1.3 Identify client's objectives
+**Step 1**:prepare design of objectives
+
+|**SI.no**|**Objectives**|
+|---------|--------------|
+|1.|Machine should be portable|
+|2.|Machine should be user friendly|
+|3.|Machine should not use any kind of fuels|
+|4.|Machine should be automatic|
+|5.|Machine should be controlled using apps|
+|6.|Batteries in machine should be replaceable|
+
+**Problem definition version 1.1**:Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.
+
+
+
+      
+## 1.4 Identify constraints
+**step 1**:prepare design of constraints
+
+|**SI.no**|**Objectives**|
+|---------|--------------|
+|1.|Weight of the machine should be less than 3Kgs|
+|2.|Cost of the machine should be less than Rs 4000|
+|3.|Machine should be ready within 4 months|
+|4.|Machine should sow 4-5 seeds at a time|
+|5.|Dimensions of machine will be nearly H-20cm L-30cm W-30cm|
+|6.|Quantity of seeds that a machine can hold will be 100g|
+
+**Problem definition version 1.2**:Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 3kgs and the cost should not exceed Rs4000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearlyQa H-20cm L-30cm W-30cm.  
+
+
+         
+## 1.5 Establish functions
+**step 1**:prepare design of constraints
+
+|**SI.no**|**Functions**|
+|---------|--------------|
+|1.|Purpose of machine is seed sowing|
+|2.|It should show any kind of indication if seed container gets empty or overloaded|
+|3.|It should hold seeds|
+
+**Problem definition version 1.3**:Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 3kgs and the cost should not exceed Rs4000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearly H-20cm L-30cm W-30cm .Machine should indicate if the seed tray gets empty or overloaded.
