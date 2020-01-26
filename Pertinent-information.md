@@ -26,8 +26,9 @@ The plough and sand cover operations are done as the machine moves forward.
 Pneumatic nozzle seeders, such as the Visser Granette, pick up one seed per nozzle (vacuum) and discharge it into the pot or tray cell. The seeding bars is matched in line with the trays. The seeds are sucked up on the nozzle from an open vibrating seed hopper. Different types of seeds can be sown into trays by mounting different needles or nozzles onto the seeder bar.
 Nozzle seeders are your best choice when sowing small volumes of different seeds because this type of tray seeding machine is relatively easy to adapt.
 
-##5.Drum tray seeding machines
+## 5.Drum tray seeding machines
 ![](https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ7D9HzDBQdytXVmPhurNkdRjkx6EI0GcYQ3sTaGkJhw6ftYWmu&s)
+
 A pneumatic drum seeder sucks the seed up through tiny holes in a sowing drum. The drum revolves in the opposite direction of the sowing conveyor and discharges the seed into the tray cell or pot. Many drum seeders are also equipped with a blowing function to clean the tiny holes. The drums are adapted to the dimensions of the tray and the size of the seed. Drum seeders are suitable for large volumes of seed (high capacity). Additionally, they are capable of sowing heavier types of seeds.
 
 
