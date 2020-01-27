@@ -85,4 +85,11 @@
 
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Function
-|SI.NO|
+|SI.NO|Functions|
+|-----|---------|
+|1|Seed sowing|
+|2|Store seeds|
+|3|Make holes|
+|4|Dispense Seeds|
+|5|Indicate overloading|
+|6|Indicate process completion| 
