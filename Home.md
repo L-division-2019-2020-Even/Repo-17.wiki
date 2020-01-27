@@ -95,7 +95,7 @@
 |6|Indicate process completion| 
 
 ## 2.2 Function Tree
-
+![f](https://user-images.githubusercontent.com/59947795/73175561-7b3c3380-4130-11ea-9d79-d21b933791cd.png)
 
 
 ## 2.3 Function Clustering
