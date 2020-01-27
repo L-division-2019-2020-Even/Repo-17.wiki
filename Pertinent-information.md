@@ -31,4 +31,12 @@ Nozzle seeders are your best choice when sowing small volumes of different seeds
 
 A pneumatic drum seeder sucks the seed up through tiny holes in a sowing drum. The drum revolves in the opposite direction of the sowing conveyor and discharges the seed into the tray cell or pot. Many drum seeders are also equipped with a blowing function to clean the tiny holes. The drums are adapted to the dimensions of the tray and the size of the seed. Drum seeders are suitable for large volumes of seed (high capacity). Additionally, they are capable of sowing heavier types of seeds.
 
+|SI.No|Components used|Mechanism|Links|
+|-----|---------------|---------|-----|
+|1|Electric Motor|It converts electrical energy into mechanic|https://en.wikipedia.org/wiki/Electric_motor|
+|2|IR Sensor|For sensing|https://wiki.metropolia.fi/display/sensor/Infrared+sensors|
+|3|Wheels|Mobility|https://en.wikipedia.org/wiki/Wheel|
+|4|Seed storage tank|For storing seeds||
+|5|Conveyor belt|Establish connection between wheels|https://en.wikipedia.org/wiki/Conveyor_belt|
+
 
