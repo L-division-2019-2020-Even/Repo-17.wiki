@@ -103,10 +103,10 @@
 
 ### 2.3.1 Sub Systems Identified
 |-|----|
-1.Sowing Unit
-2.Indication Unit
-3.Casing Unit.
-4.Mobility Unit.
+|1.|Sowing Unit|
+|2.|Indication Unit|
+|3.|Casing Unit|
+|4.|Mobility Unit|
 
 ## 2.4 Establishing Means - Morphological Chart
 
