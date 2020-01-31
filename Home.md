@@ -130,3 +130,62 @@
 ### 2.5.3 Concept 3
 
 ### 2.5.4 Concept 4
+
+# 2.6 Concept Selection
+## 2.6.1 Weightage To Objective
+
+
+
+
+
+|SI.No.|OBJECTIVE|WEIGHTAGE|
+|------|---------|---------|
+|1|Portability|       |
+|2|User friendly|      |
+|3|Automatic|      |
+|4|Controlled using apps|   |
+|5|Replaceable batteries|    |
+
+## 2.6.2 Pugh Chart
+
+
+
+|OBJECTIVE|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
+|---------|---------|----------|---------|---------| 
+|Portability|        |          |         |        |
+|User friendly|       |         |          |        |
+|Automatic|         |           |           |        |
+|Controlled using apps|         |          |         |       |
+|Replaceable batteries|         |         |         |        |    
+|+Score|      |       |        |        |
+|-Score|       |        |        |         |
+|Total|        |        |          |          |
+
+## 2.6.3 Justification
+
+
+
+|CCNCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|--------|----------|------------|------------|
+|Concept 1| Portability|         |                                       |
+|          |User friendly|        |                                      |
+|          |Automatic|         |                                         |
+|           |Controlled using apps|          |                             |
+|         |Replaceable batteries|              |                              |
+|Concept 2|Portability|        |                       |
+|          |User friendly|       |                   |
+|          | Automatic|       |                            |
+|           |Controlled using apps|             |             |
+|            |Replaceable batteries|             |                          |
+|Concept 3|Portability|        |                       |
+|          |User friendly|       |                      |
+|          |Automatic|       |                            |
+|          |Controlled using apps|      |                   |
+|           |Replaceable batteries|               |                |
+|Concept 4|Portability|        |                       |
+|          |User friendly|       |               |
+|          |Automatic|       |                            |
+|              |Controlled using apps|      |                   |
+|                 |Replaceable batteries|               |                |
+
+# 2.6.4 SELECTED DESIGN
