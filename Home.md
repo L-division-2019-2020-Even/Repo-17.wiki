@@ -145,11 +145,11 @@
 
 |SI.No.|OBJECTIVE|WEIGHTAGE|
 |------|---------|---------|
-|1|Portability|       |
-|2|User friendly|      |
-|3|Automatic|      |
-|4|Controlled using apps|   |
-|5|Replaceable batteries|    |
+|1|Portability|   7    |
+|2|User friendly|  6    |
+|3|Automatic|   9   |
+|4|Controlled using apps| 8  |
+|5|Replaceable batteries|  5  |
 
 ## 2.6.2 Pugh Chart
 
