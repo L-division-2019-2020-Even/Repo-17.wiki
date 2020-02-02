@@ -144,14 +144,14 @@
 
 |OBJECTIVE|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |---------|---------|----------|---------|---------| 
-|Portability|        |          |         |        |
-|Semi Automatic|         |           |           |        |
-|Controlled using apps|         |          |         |       |
-|Replaceable batteries|         |         |         |        |  
-|Mobility|   |  |  |  |
-|+Score|      |       |        |        |
-|-Score|       |        |        |         |
-|Total|        |        |          |          |
+|Portability|        |          |         |Datum|
+|Semi Automatic|         |           |           |  Datum      |
+|Controlled using apps|         |          |         | Datum      |
+|Replaceable batteries|         |         |         |       Datum |  
+|Mobility|   |  |  |  Datum|
+|+Score|      |       |        |    0    |
+|-Score|       |        |        |   0      |
+|Total|        |        |          |  0        |
 
 ## 2.6.3 Justification
 
