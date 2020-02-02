@@ -130,7 +130,7 @@
 
 ### 2.5.1 Concept 1
 
-
+![Ss](https://user-images.githubusercontent.com/59947795/73604904-9938e680-45bd-11ea-8b83-5b7eb51e4114.jpeg)
 ### 2.5.2 Concept 2
 
 ### 2.5.3 Concept 3
