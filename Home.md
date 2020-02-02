@@ -129,7 +129,7 @@
 ## 2.5 Concept Generation
 
 ### 2.5.1 Concept 1
-![SS](https://user-images.githubusercontent.com/59947795/73604827-e10b3e00-45bc-11ea-979d-801a9fd5b0e6.jpeg)
+
 
 ### 2.5.2 Concept 2
 
