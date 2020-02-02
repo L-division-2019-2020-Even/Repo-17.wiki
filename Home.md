@@ -132,10 +132,11 @@
 ## 2.6.1 Weightage To Objective
 |SI.No.|OBJECTIVE|WEIGHTAGE|
 |------|---------|---------|
-|1|Portability|  9   |
-|2|Semi Automatic|   6   |
-|3|Controlled using apps| 8  |
-|4|Replaceable batteries|  5  |
+|1|Portability|9|
+|2|Semi Automatic|6|
+|3|Controlled using apps|8|
+|4|Replaceable batteries|5|
+|5|Mobility|7|
 
 ## 2.6.2 Pugh Chart
 
@@ -146,7 +147,8 @@
 |Portability|        |          |         |        |
 |Semi Automatic|         |           |           |        |
 |Controlled using apps|         |          |         |       |
-|Replaceable batteries|         |         |         |        |    
+|Replaceable batteries|         |         |         |        |  
+|Mobility|   |  |  |  |
 |+Score|      |       |        |        |
 |-Score|       |        |        |         |
 |Total|        |        |          |          |
@@ -161,17 +163,21 @@
 |          |Semi Automatic|         |                                         |
 |           |Controlled using apps|          |                             |
 |         |Replaceable batteries|              |                              |
+|       |Mobility| |  |
 |Concept 2|Portability|        |                       |
 |          |Semi Automatic|       |                            |
 |           |Controlled using apps|             |             |
 |            |Replaceable batteries|             |                          |
+|       |Mobility| |  |
 |Concept 3|Portability|        |                       |
 |          |Semi Automatic|       |                            |
 |          |Controlled using apps|      |                   |
 |          |Replaceable batteries|               |                |
+|       |Mobility| |  |
 |Concept 4|Portability|        |                       |
 |          |Semi Automatic|       |                            |
 |          |Controlled using apps|      |                   |
 |          |Replaceable batteries|               |                |
+|       |Mobility| |  |
 
 # 2.6.4 SELECTED DESIGN
