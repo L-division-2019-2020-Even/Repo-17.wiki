@@ -9,23 +9,19 @@
 |----|-------------|--------|-----------------------------|
 |1.|Purpose of the machine?|Seed Sowing in trays|Function|
 |2.|Machine should be fixed or portable?|The machine should be portable|Objective|
-|3.|What should be the maximum weight of the machine?|Less than 3kgs|Constraint|
+|3.|What should be the maximum weight of the machine?|Less than 5kgs|Constraint|
 |4.|Should the machine be user friendly?|Yes the machine should be user friendly|Objective|
-|5.|How much machine can cost?|Try to make it within Rs4000|Constraint|
+|5.|How much machine can cost?|Try to make it within Rs5000|Constraint|
 |6.|Within what time you want it to be done?|Within 4 months|Constraint|
 |7.|Number of seeds that a machine should sow at a time?|4-5|Constraint|
 |8.|For which shape of seeds the machine should work?|The machine should work for all shape of seeds|Objective|
-|9.|What should be the size of the machine?| try to make within H-20cm L-30cm W-30cm|Constraint|
+|9.|What should be the size of the machine?| try to make within H-30cm L-30cm W-30cm|Constraint|
 |10.|Quantity of seeds that a machine can hold at a time?|Less than 100g|Constraint|
 |11.|Does the machine require fuel to run?|No fuel is used|Objective|
 |12.|Do you need any indication if the seed container is empty?|Yes the should be an indication of light or sound|Function|
 |13.|Should the machine automatic or manual?|The machine should be automatic|Objective|  
 |14.|How should we control the machine?|Using an app|Objective|
 |15.|What other features are expected?|Replaceable battery|Objective| 
-|16.|what all the things it has to hold|It should hold seeds|Function|
-
-
-
              
 ## 1.2 Basic survey and requirements  
 |  **Observation from surveys**  |  **Requirements**  |
@@ -61,14 +57,14 @@
 
 |**SI.no**|**Objectives**|
 |---------|--------------|
-|1.|Weight of the machine should be less than 3Kgs|
-|2.|Cost of the machine should be less than Rs 4000|
+|1.|Weight of the machine should be less than 5Kgs|
+|2.|Cost of the machine should be less than Rs 5000|
 |3.|Machine should be ready within 4 months|
 |4.|Machine should sow 4-5 seeds at a time|
-|5.|Dimensions of machine will be nearly H-20cm L-30cm W-30cm|
+|5.|Dimensions of machine will be nearly H-30cm L-30cm W-30cm|
 |6.|Quantity of seeds that a machine can hold will be 100g|
 
-**Problem definition version 1.2**:Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 3kgs and the cost should not exceed Rs4000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearlyQa H-20cm L-30cm W-30cm.  
+**Problem definition version 1.2**:Design a automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 5kgs and the cost should not exceed Rs5000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearly H-30cm L-30cm W-30cm.  
 
 
          
@@ -81,7 +77,7 @@
 |2.|It should show any kind of indication if seed container gets empty or overloaded|
 |3.|It should hold seeds|
 
-**Problem definition version 1.3**:Design an automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 3kgs and the cost should not exceed Rs4000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearly H-20cm L-30cm W-30cm .Machine should indicate if the seed tray gets empty or overloaded.
+**Problem definition version 1.3**:Design an automatic,portable and user friendly seed sowing machine in tray which can sow seeds of all shapes.It should be controlled using app.It is a fuel less machine with replaceable battery.Weight of the machine should be less than 5kgs and the cost should not exceed Rs5000. Maximum quantity of seeds that container can hold is 100g and it can sow about 4-5 seeds at a time.It should be ready within 4 months and dimensions of machine are nearly H-30cm L-30cm W-30cm .Machine should indicate if the seed tray gets empty or overloaded.
 
 # 2.Conceptual Design and Product Architecture
 ## 2.1 Establishing Function
@@ -121,11 +117,6 @@
 |5.|Mobility|Conveyor Belt![12](https://user-images.githubusercontent.com/59947795/73565427-87552780-4487-11ea-8490-83b8b1a2169b.png)|Chains![images (1)](https://user-images.githubusercontent.com/59947795/73565443-8e7c3580-4487-11ea-9bb1-550008750575.jpg)|Rollers![images (2)](https://user-images.githubusercontent.com/59947795/73565455-92a85300-4487-11ea-893c-996285cc4444.jpg)|Wheels![images](https://user-images.githubusercontent.com/59947795/73565466-963bda00-4487-11ea-9282-5d57fae76e65.jpg)|
 |6.|Process completion indication|Buzzer![download](https://user-images.githubusercontent.com/59947795/73562346-f1b69980-4480-11ea-8b74-ea5aaba36c31.jpg)|LED![download (1)](https://user-images.githubusercontent.com/59947795/73562546-5e319880-4481-11ea-84a3-51b15418b99a.jpg)|Speaker![download (2)](https://user-images.githubusercontent.com/59947795/73562791-d7c98680-4481-11ea-8edc-1019a80b5cf2.jpg)|LED Display![images](https://user-images.githubusercontent.com/59947795/73562931-2aa33e00-4482-11ea-97f1-4ddb63da4549.jpg)|
 
-
-
-
-
-
 ## 2.5 Concept Generation
 
 ### 2.5.1 Concept 1
@@ -139,18 +130,12 @@
 
 # 2.6 Concept Selection
 ## 2.6.1 Weightage To Objective
-
-
-
-
-
 |SI.No.|OBJECTIVE|WEIGHTAGE|
 |------|---------|---------|
-|1|Portability|   7    |
-|2|User friendly|  6    |
-|3|Automatic|   9   |
-|4|Controlled using apps| 8  |
-|5|Replaceable batteries|  5  |
+|1|Portability|  9   |
+|2|Semi Automatic|   6   |
+|3|Controlled using apps| 8  |
+|4|Replaceable batteries|  5  |
 
 ## 2.6.2 Pugh Chart
 
@@ -159,8 +144,7 @@
 |OBJECTIVE|CONCEPT 1|CONCEPT 2|CONCEPT 3|CONCEPT 4|
 |---------|---------|----------|---------|---------| 
 |Portability|        |          |         |        |
-|User friendly|       |         |          |        |
-|Automatic|         |           |           |        |
+|Semi Automatic|         |           |           |        |
 |Controlled using apps|         |          |         |       |
 |Replaceable batteries|         |         |         |        |    
 |+Score|      |       |        |        |
@@ -171,27 +155,23 @@
 
 
 
-|CCNCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
+|CONCEPTS|OBJECTIVES|SCORE GIVEN|JUSTIFICATION|
 |--------|----------|------------|------------|
 |Concept 1| Portability|         |                                       |
-|          |User friendly|        |                                      |
-|          |Automatic|         |                                         |
+|          |Semi Automatic|         |                                         |
 |           |Controlled using apps|          |                             |
 |         |Replaceable batteries|              |                              |
 |Concept 2|Portability|        |                       |
-|          |User friendly|       |                   |
-|          | Automatic|       |                            |
+|          |Semi Automatic|       |                            |
 |           |Controlled using apps|             |             |
 |            |Replaceable batteries|             |                          |
 |Concept 3|Portability|        |                       |
-|          |User friendly|       |                      |
-|          |Automatic|       |                            |
+|          |Semi Automatic|       |                            |
 |          |Controlled using apps|      |                   |
-|           |Replaceable batteries|               |                |
+|          |Replaceable batteries|               |                |
 |Concept 4|Portability|        |                       |
-|          |User friendly|       |               |
-|          |Automatic|       |                            |
-|              |Controlled using apps|      |                   |
-|                 |Replaceable batteries|               |                |
+|          |Semi Automatic|       |                            |
+|          |Controlled using apps|      |                   |
+|          |Replaceable batteries|               |                |
 
 # 2.6.4 SELECTED DESIGN
