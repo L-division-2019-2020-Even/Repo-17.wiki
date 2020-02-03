@@ -1,1 +1,3 @@
-Welcome to the Repo-17 wiki!
+# Team Information-
+|Name|USN|Roll.No|
+|----|---|-------|
