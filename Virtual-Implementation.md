@@ -21,14 +21,8 @@
 |FUNCTION              |SPECIFICATION               |
 |----------------------|----------------------------|
 |Sowing seed           | The machine must sow 2 to 3 seeds at a time|
-|Store seeds            ||
-|Dispense seeds                      |                             |
-|Indicate overloading         |                           |
-|Indicate completion of process| Beep for 1 sound|
+|Store seeds            |The machine should store 100 grams of seed|
+|Dispense seeds                      | The machine should dispensee 2 to 3 seeds at a time                            |
+|Indicate overloading /empty  | Beep for 1 sound  |
+|Indicate completion of process| Light|
 
-# TEMPLATE FOR FUNCTIONAL SPECIFICATION:
-
-|FUNCTION|SPECIFICATION|
-|--------|-------------|
-|         |            | 
-|          |            |
