@@ -58,9 +58,19 @@ STEP 4:else,stop DC MOTOR 2
 
 STEP 5:stop
 
-**## SOWING UNIT**
+**SOWING UNIT**
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Capture.PNG)
+
+
+
+
+**SEED SOWING MACHINE**
+
+
+
+![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/SEED%20SOWING.PNG)
+
 
 
 # VIRTUAL INTEGRATION:
