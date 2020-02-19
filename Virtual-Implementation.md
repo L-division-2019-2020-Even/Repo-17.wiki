@@ -59,8 +59,13 @@ STEP 5:stop
 **SOWING UNIT**
 
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Capture.PNG)
+
+ALGORITHM:
+
 STEP 1:START
+
 STEP 2: take value from IR2 
+
 STEP 3:if the IR2 value is 0(that means obstacle(sees) is there)
        turn on DC MOTOR 2(motor for dropping mechanism)
 
