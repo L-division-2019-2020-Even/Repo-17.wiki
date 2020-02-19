@@ -11,6 +11,8 @@
 
 # ELECTRONIC CIRCUIT DIAGRAM :
 ## SEED DISPENSING UNIT:
+
+
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Seed%20dispensing%20unit.png?raw=true)
 ## MOBILITY UNIT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Mobility.png?raw=true)
@@ -56,7 +58,9 @@ STEP 4:else,stop DC MOTOR 2
 
 STEP 5:stop
 
+**## SOWING UNIT**
 
+![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Capture.PNG)
 
 # VIRTUAL INTEGRATION:
 
