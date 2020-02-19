@@ -13,7 +13,14 @@
 
 # FLOW CHART/SIMULINK MODEL :
 
+**## MOBILITY UNIT:**
+
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/mobitlity%20unit.PNG)
+
+
+**## SENSING UNIT:**
+
+![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/sensing%20unit.PNG)
 
 # VIRTUAL INTEGRATION:
 
