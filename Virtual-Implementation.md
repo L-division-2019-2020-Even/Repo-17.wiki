@@ -10,9 +10,13 @@
 
 
 # ELECTRONIC CIRCUIT DIAGRAM :
+## SEED DISPENSING UNIT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Seed%20dispensing%20unit.png?raw=true)
+## MOBILITY UNIT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Mobility.png?raw=true)
+## INDICATION UNIT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Indication%20unit.png?raw=true)
+## FINAL CIRCUIT:
 ![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Final%20ckt.png?raw=true)
 # FLOW CHART/SIMULINK MODEL :
 
