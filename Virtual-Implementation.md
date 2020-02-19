@@ -10,8 +10,9 @@
 
 
 # ELECTRONIC CIRCUIT DIAGRAM :
-
+![](https://github.com/L-division-2019-2020-Even/Repo-17/blob/master/Seed%20dispensing%20unit.png?raw=true)
 # FLOW CHART/SIMULINK MODEL :
+
 
 ## **MOBILITY UNIT:**
 
